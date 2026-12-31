@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoverKeep desk — sample members</title>
+  <meta name="description" content="CoverKeep sample coverage-retention desk with fictional members. Data stays in this browser.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#app-main">Skip to desk</a>
+  <div class="sample-banner" role="status">Sample data — fictional members. Do not enter real patient information. Simulated AI drafts only; nothing is sent.</div>
+  <div class="app-shell">
+    <aside class="app-nav" id="app-nav">
+      <a class="brand-lockup" href="../index.html">
+        <img src="../assets/logo.svg" alt="">
+        <span>CoverKeep</span>
+      </a>
+      <button class="nav-btn" data-route="dashboard" type="button">Dashboard</button>
+      <button class="nav-btn" data-route="roster" type="button">Member roster</button>
+      <button class="nav-btn" data-route="queue" type="button">Work queue</button>
+      <a href="../index.html">Back to site</a>
+      <div class="nav-foot">
+        Riverbend Community Health<br>
+        Local sample desk · rules vary by state
+      </div>
+    </aside>
+    <div class="app-main" id="app-main">
+      <div class="app-top">
+        <div>
+          <button class="btn btn-secondary btn-small mobile-nav-toggle" type="button" id="mobile-nav-toggle">Menu</button>
+          <h1 id="view-title">Dashboard</h1>
+          <p class="muted" id="view-subtitle">Coverage retention for the Riverbend sample caseload.</p>
+        </div>
+        <div class="toolbar">
+          <button class="btn btn-secondary btn-small" type="button" id="btn-add">Add member</button>
+          <button class="btn btn-secondary btn-small" type="button" id="btn-export">Export CSV</button>
+          <label class="btn btn-secondary btn-small" for="csv-file">Import CSV</label>
+          <input class="sr-only" id="csv-file" type="file" accept=".csv,text/csv">
+          <button class="btn btn-ghost btn-small" type="button" id="btn-reset">Reset sample data</button>
+        </div>
+      </div>
+      <div id="view"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="member-modal" role="dialog" aria-modal="true" aria-labelledby="member-modal-title">
+    <div class="modal">
+      <h2 id="member-modal-title">Add member</h2>
+      <form id="member-form">
+        <input type="hidden" name="id">
+        <div class="form-grid">
+          <div><label for="f-first">First name</label><input id="f-first" name="firstName" required></div>
+          <div><label for="f-last">Last name</label><input id="f-last" name="lastName" required></div>
+          <div><label for="f-phone">Phone</label><input id="f-phone" name="phone"></div>
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email"></div>
+          <div><label for="f-lang">Preferred language</label>
+            <select id="f-lang" name="language"><option>English</option><option>Spanish</option></select>
+          </div>
+          <div><label for="f-mid">Medicaid ID (sample)</label><input id="f-mid" name="medicaidId"></div>
+          <div><label for="f-renew">Renewal date</label><input id="f-renew" name="renewalDate" type="date" required></div>
+          <div><label for="f-assign">Assigned to</label><select id="f-assign" name="assignedTo"></select></div>
+          <div><label for="f-hours">Hours this month</label><input id="f-hours" name="hours" type="number" min="0" max="200"></div>
+          <div><label for="f-exempt">Exemption screener</label><select id="f-exempt" name="exemptionType"></select></div>
+        </div>
+        <label for="f-notes">Notes</label>
+        <textarea id="f-notes" name="notes"></textarea>
+        <p class="notice">Exemption categories are a screening aid. Check your state’s rules before treating anyone as excluded from work requirements.</p>
+        <p>
+          <label><input type="checkbox" name="coverageLost"> Coverage already lost</label>
+        </p>
+        <p>
+          <button class="btn btn-primary" type="submit">Save member</button>
+          <button class="btn btn-secondary" type="button" id="member-cancel">Cancel</button>
+        </p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/seed.js"></script>
+  <script src="../js/engine.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
