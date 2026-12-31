@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoverKeep — Coverage retention desk for Medicaid renewals</title>
+  <meta name="description" content="CoverKeep helps community health centers, hospital financial counselors, and nonprofit benefits navigators keep members covered through 6-month Medicaid renewals and work-requirement reporting.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand-lockup" href="index.html">
+        <img src="assets/logo.svg" alt="">
+        <span>CoverKeep</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">Menu</button>
+      <nav class="nav-links" id="site-nav" aria-label="Primary">
+        <a href="#problem">The problem</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#waitlist">Waitlist</a>
+        <a class="btn btn-primary btn-small" href="app/index.html">Open the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">For FQHCs, hospital counselors, and benefits navigators</p>
+          <h1>Keep every member covered when Medicaid paperwork gets harder.</h1>
+          <p class="lede">CoverKeep is a coverage-retention desk for small navigator teams. Track 6-month renewals, log community-engagement hours, screen exemptions, collect missing proof, and draft the next reminder before a member loses coverage.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="app/index.html">Open the sample desk</a>
+            <a class="btn btn-secondary" href="#waitlist">Join the waitlist</a>
+          </div>
+          <p class="hero-note">The live desk uses fictional sample members and stores data in your browser. Rule-based “AI” drafts are labeled as simulated. Not legal advice — Medicaid rules vary by state.</p>
+        </div>
+        <aside class="hero-card" aria-label="Sample dashboard preview">
+          <header>
+            <strong>Riverbend desk · sample</strong>
+            <span class="pill pill-risk">3 at risk</span>
+          </header>
+          <div class="mini-kpis">
+            <div class="mini-kpi"><span class="muted">Covered</span><strong>9</strong></div>
+            <div class="mini-kpi"><span class="muted">Renewal due</span><strong>5</strong></div>
+            <div class="mini-kpi"><span class="muted">Hours missing</span><strong>4</strong></div>
+          </div>
+          <ul class="mini-list">
+            <li><span>Elena Vasquez · hours short</span><span class="pill pill-hours">62 / 80</span></li>
+            <li><span>Sofia Ramirez · renewal in 11 days</span><span class="pill pill-risk">At risk</span></li>
+            <li><span>Priya Shah · pay stubs pending</span><span class="pill pill-docs">Docs</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="container">
+        <h2>Patients lose coverage over paperwork. Clinics lose the visit.</h2>
+        <p class="section-lead">Starting January 1, 2027, most Medicaid expansion adults face eligibility renewals every 6 months instead of every 12 months. Many of the same adults are also subject to work or community-engagement requirements. A missed form, a short hours log, or an unscreened exemption can end coverage even when the person still qualifies.</p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-badge">6</div>
+            <h3>Renewals come twice as often</h3>
+            <p>CMS describes Section 71107 as requiring 6-month redeterminations for the adult expansion group, beginning with renewals scheduled on or after January 1, 2027. <a href="https://www.medicaid.gov/medicaid/downloads/elig-redet-section-71107-deck.pdf">Read the CMS Section 71107 deck</a>.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge">44</div>
+            <h3>Work requirements in most states</h3>
+            <p>KFF reports that 44 states, including DC, must condition Medicaid eligibility for expansion adults on work requirements starting January 1, 2027, or earlier at state option. <a href="https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/">See the KFF tracker</a>.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge">HH</div>
+            <h3>Enforcement timing still varies</h3>
+            <p>KFF also reports that CMS announced states could adopt a hold-harmless period delaying enforcement of work requirements through June 30, 2027. States still need to verify compliance or exclusions. Check your state’s current posture.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" style="background: var(--paper-2);">
+      <div class="container">
+        <h2>A desk built for the navigator who owns the caseload</h2>
+        <p class="section-lead">CoverKeep keeps the operational picture in one place: who is covered, who is due, who is short on hours, and who still owes proof.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Renewal radar</h3>
+            <p>See upcoming deadlines in the next 30, 60, and 90 days so outreach starts before the state packet is already late.</p>
+          </article>
+          <article class="card">
+            <h3>Hours log against the 80-hour month</h3>
+            <p>Record monthly work and community-engagement hours. The sample desk uses an 80-hour monthly rule and flags shortfalls. Confirm the rule your state is applying.</p>
+          </article>
+          <article class="card">
+            <h3>Exemption screener</h3>
+            <p>Walk through common categories such as caregiver of a young child, medically frail, pregnant, student, or already meeting SNAP/TANF requirements — then mark “check your state’s rules.”</p>
+          </article>
+          <article class="card">
+            <h3>Document checklist</h3>
+            <p>Track renewal forms, income proof, hours logs, and exemption papers so the missing item is obvious before anyone drafts a reminder.</p>
+          </article>
+          <article class="card">
+            <h3>Bilingual reminder drafts</h3>
+            <p>A simulated assistant writes plain-language English and Spanish texts that name the specific missing proof. Copy the draft. Nothing is sent from this demo.</p>
+          </article>
+          <article class="card">
+            <h3>Work queue and roster</h3>
+            <p>Sort by urgency, assign a teammate, complete the task, add or edit a member, and import or export CSV when the team still lives in a spreadsheet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <h2>How a small team uses CoverKeep</h2>
+        <p class="section-lead">Four steps from a messy caseload to a same-day outreach list.</p>
+        <div class="grid-4 steps">
+          <article class="card step">
+            <h3>Load the roster</h3>
+            <p>Start with the sample members, add people by hand, or import a CSV from the clinic’s working list.</p>
+          </article>
+          <article class="card step">
+            <h3>Read the risk</h3>
+            <p>Each member gets a status, a risk score, and a plain reason: hours short, documents pending, or a renewal inside 30 days.</p>
+          </article>
+          <article class="card step">
+            <h3>Draft the ask</h3>
+            <p>Open the member, generate a reminder that names the missing proof, and copy it into the channel your clinic already uses.</p>
+          </article>
+          <article class="card step">
+            <h3>Close the loop</h3>
+            <p>Log hours, mark documents received, complete the queue item, and keep the timeline so the next navigator can pick up the case.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="who" style="background: var(--paper-2);">
+      <div class="container">
+        <h2>Who CoverKeep is for</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Community health centers</h3>
+            <p>FQHC enrollment and enabling-services teams that already help patients apply, renew, and stay on Medicaid between visits.</p>
+          </article>
+          <article class="card">
+            <h3>Hospital financial counselors</h3>
+            <p>Counselors who need a shared view of which patients are approaching a renewal or sitting in a coverage gap after a procedural loss.</p>
+          </article>
+          <article class="card">
+            <h3>Nonprofit benefits navigators</h3>
+            <p>Community organizations that coach members through work-requirement proof, exemptions, and the next state deadline.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2>Pricing</h2>
+        <p class="pricing-flag">Hypothetical / example pricing — not an offer</p>
+        <p class="section-lead">These figures show how a coverage-retention desk might be packaged. They are examples for planning conversations, not published rates.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Navigator</h3>
+            <p class="price">$0 <small>/ month example</small></p>
+            <p>Sample desk, local roster, reminder drafts, and CSV import for a single navigator evaluating the workflow.</p>
+            <a class="btn btn-secondary" href="app/index.html">Try the sample desk</a>
+          </article>
+          <article class="card">
+            <h3>Clinic</h3>
+            <p class="price">$240 <small>/ month example</small></p>
+            <p>Shared caseload, work queue, bilingual drafts, and renewal radar for one health center or counseling team.</p>
+            <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
+          </article>
+          <article class="card">
+            <h3>Network</h3>
+            <p class="price">Custom <small>example</small></p>
+            <p>Multi-site roster, role-based assignment, and implementation support for hospital systems or navigator coalitions.</p>
+            <a class="btn btn-secondary" href="#waitlist">Talk with us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" style="background: var(--paper-2);">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Is CoverKeep legal advice?</summary>
+          <p>No. Medicaid renewal timing, work-requirement rules, exemptions, and hold-harmless choices vary by state. Use CoverKeep as an operations desk and confirm requirements with your state Medicaid agency and counsel.</p>
+        </details>
+        <details>
+          <summary>Does the app send text messages?</summary>
+          <p>No. The assistant drafts English and Spanish reminder text. You can copy it. Simulated send only records an activity on the sample timeline. Nothing leaves the browser.</p>
+        </details>
+        <details>
+          <summary>Is the AI a live model?</summary>
+          <p>No. Drafts and case-note summaries are produced by labeled, rule-based logic that reads the member’s missing documents, hours, exemption status, and renewal date.</p>
+        </details>
+        <details>
+          <summary>Where is data stored?</summary>
+          <p>Member records and waitlist sign-ups stay in this browser’s localStorage. There is no backend, no account, and no API key. Do not enter real patient information in this public demo.</p>
+        </details>
+        <details>
+          <summary>What changed on January 1, 2027?</summary>
+          <p>CMS materials on Section 71107 describe 6-month renewals for the adult expansion group beginning with renewals scheduled on or after that date. KFF’s tracker describes Medicaid work requirements taking effect in 44 states on the same date or earlier at state option, with a possible hold-harmless enforcement delay through June 30, 2027.</p>
+        </details>
+        <details>
+          <summary>Can I use this offline?</summary>
+          <p>Yes. Open <code>index.html</code> locally. Fonts fall back to system stacks if a font CDN is unavailable. The app does not require a network call to run.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="waitlist">
+      <div class="container waitlist-panel">
+        <div>
+          <h2>Join the CoverKeep waitlist</h2>
+          <p>Tell us who you are and how your team handles renewals today. Sign-ups are stored in this browser so you can confirm the form works. A production waitlist would send the same fields to a secure intake — this static site does not.</p>
+          <p class="muted">Please do not include patient names or Medicaid ID numbers.</p>
+        </div>
+        <form id="waitlist-form" novalidate>
+          <div class="row">
+            <div>
+              <label for="wl-name">Full name</label>
+              <input id="wl-name" name="name" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="wl-email">Work email</label>
+              <input id="wl-email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="wl-org">Organization</label>
+              <input id="wl-org" name="organization" autocomplete="organization" required>
+            </div>
+            <div>
+              <label for="wl-role">Role</label>
+              <select id="wl-role" name="role" required>
+                <option value="">Select a role</option>
+                <option>FQHC navigator or enrollment specialist</option>
+                <option>Hospital financial counselor</option>
+                <option>Nonprofit benefits navigator</option>
+                <option>Clinic operations lead</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <label for="wl-state">State</label>
+          <input id="wl-state" name="state" autocomplete="address-level1" required>
+          <label for="wl-notes">What should CoverKeep help your team do first?</label>
+          <textarea id="wl-notes" name="notes"></textarea>
+          <p style="margin-top:16px;">
+            <button class="btn btn-primary" type="submit">Save my waitlist request</button>
+          </p>
+          <p class="form-status" id="waitlist-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand-lockup" href="index.html">
+          <img src="assets/logo.svg" alt="">
+          <span>CoverKeep</span>
+        </a>
+        <p>Coverage retention for the teams who keep Medicaid members enrolled.</p>
+      </div>
+      <div>
+        <p><a href="app/index.html">Open the app</a></p>
+        <p><a href="privacy.html">Privacy</a></p>
+        <p><a href="terms.html">Terms</a></p>
+        <p class="source-list"><a href="https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/">KFF work requirements tracker</a></p>
+        <p class="source-list"><a href="https://www.medicaid.gov/medicaid/downloads/elig-redet-section-71107-deck.pdf">CMS Section 71107 deck</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
